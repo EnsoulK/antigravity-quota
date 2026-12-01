@@ -1,36 +1,36 @@
 {
-  "pushed_at_epoch": 1796083864,
-  "pushed_at_iso": "2026-12-01T00:11:04.967239+00:00",
+  "pushed_at_epoch": 1796084176,
+  "pushed_at_iso": "2026-12-01T00:16:16.859816+00:00",
   "gemini_daily_pct": 100,
-  "gemini_daily_reset_epoch": 1796101864,
-  "gemini_daily_reset_iso": "2026-12-01T05:11:04Z",
+  "gemini_daily_reset_epoch": 1796102176,
+  "gemini_daily_reset_iso": "2026-12-01T05:16:16Z",
   "weekly_pct": 9.3,
   "weekly_reset_epoch": 1796341395,
   "weekly_reset_iso": "2026-12-03T23:43:15Z",
   "models": {
     "gemini": {
-      "updated_epoch": 1796083864,
+      "updated_epoch": 1796084176,
       "key": "gemini",
       "display_name": "Gemini Models",
-      "description": "Models within this group: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)",
+      "description": "Models within this group: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon), Gemini 3.8 Flash",
       "daily_pct": 100,
-      "daily_reset_epoch": 1796101864,
-      "daily_reset_iso": "2026-12-01T05:11:04Z",
+      "daily_reset_epoch": 1796102176,
+      "daily_reset_iso": "2026-12-01T05:16:16Z",
       "weekly_pct": 9.3,
       "weekly_reset_epoch": 1796341395,
       "weekly_reset_iso": "2026-12-03T23:43:15Z"
     },
     "claude_code": {
       "key": "claude_code",
-      "updated_epoch": 1796083864,
+      "updated_epoch": 1796084176,
       "display_name": "Claude Code",
       "description": "Claude (5H + 주간)",
       "daily_pct": 87.0,
-      "daily_reset_epoch": 1796088599,
-      "daily_reset_iso": "2026-12-01T01:29:59.524370+00:00",
+      "daily_reset_epoch": 1796088600,
+      "daily_reset_iso": "2026-12-01T01:30:00.325416+00:00",
       "weekly_pct": 79.0,
-      "weekly_reset_epoch": 1796457599,
-      "weekly_reset_iso": "2026-12-05T07:59:59.524390+00:00"
+      "weekly_reset_epoch": 1796457600,
+      "weekly_reset_iso": "2026-12-05T08:00:00.325433+00:00"
     }
   }
 }
