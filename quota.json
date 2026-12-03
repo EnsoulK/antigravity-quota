@@ -1,6 +1,6 @@
 {
-  "pushed_at_epoch": 1796335748,
-  "pushed_at_iso": "2026-12-03T22:09:08.971962+00:00",
+  "pushed_at_epoch": 1796336059,
+  "pushed_at_iso": "2026-12-03T22:14:19.442470+00:00",
   "gemini_daily_pct": 96.8,
   "gemini_daily_reset_epoch": 1796348299,
   "gemini_daily_reset_iso": "2026-12-04T01:38:19Z",
@@ -9,7 +9,7 @@
   "weekly_reset_iso": "2026-12-08T06:35:19Z",
   "models": {
     "gemini": {
-      "updated_epoch": 1796335624,
+      "updated_epoch": 1796335938,
       "key": "gemini",
       "display_name": "Gemini Models",
       "description": "Models within this group: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)",
@@ -22,15 +22,15 @@
     },
     "claude_code": {
       "key": "claude_code",
-      "updated_epoch": 1796335748,
+      "updated_epoch": 1796336059,
       "display_name": "Claude Code",
       "description": "Claude (5H + 주간)",
-      "daily_pct": 82.0,
-      "daily_reset_epoch": 1796346600,
-      "daily_reset_iso": "2026-12-04T01:10:00.330295+00:00",
+      "daily_pct": 81.0,
+      "daily_reset_epoch": 1796346599,
+      "daily_reset_iso": "2026-12-04T01:09:59.868138+00:00",
       "weekly_pct": 58.0,
-      "weekly_reset_epoch": 1796457600,
-      "weekly_reset_iso": "2026-12-05T08:00:00.330324+00:00"
+      "weekly_reset_epoch": 1796457599,
+      "weekly_reset_iso": "2026-12-05T07:59:59.868163+00:00"
     }
   }
 }
