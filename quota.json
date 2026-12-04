@@ -1,21 +1,21 @@
 {
-  "pushed_at_epoch": 1796400418,
-  "pushed_at_iso": "2026-12-04T16:06:58.726642+00:00",
+  "pushed_at_epoch": 1796400549,
+  "pushed_at_iso": "2026-12-04T16:09:09.334675+00:00",
   "gemini_daily_pct": 100,
-  "gemini_daily_reset_epoch": 1796418234,
-  "gemini_daily_reset_iso": "2026-12-04T21:03:54Z",
+  "gemini_daily_reset_epoch": 1796418549,
+  "gemini_daily_reset_iso": "2026-12-04T21:09:09Z",
   "weekly_pct": 70.0,
   "weekly_reset_epoch": 1796711719,
   "weekly_reset_iso": "2026-12-08T06:35:19Z",
   "models": {
     "gemini": {
-      "updated_epoch": 1796400233,
+      "updated_epoch": 1796400549,
       "key": "gemini",
       "display_name": "Gemini Models",
       "description": "Models within this group: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)",
       "daily_pct": 100,
-      "daily_reset_epoch": 1796418234,
-      "daily_reset_iso": "2026-12-04T21:03:54Z",
+      "daily_reset_epoch": 1796418549,
+      "daily_reset_iso": "2026-12-04T21:09:09Z",
       "weekly_pct": 70.0,
       "weekly_reset_epoch": 1796711719,
       "weekly_reset_iso": "2026-12-08T06:35:19Z"
