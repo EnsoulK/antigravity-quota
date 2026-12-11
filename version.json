@@ -1,6 +1,1 @@
-{
-  "versionCode": 21,
-  "versionName": "1.8.2",
-  "downloadUrl": "https://github.com/EnsoulK/antigravity-quota/releases/download/v1.8.2/AIQuota_v1.8.2.apk",
-  "changelog": "v1.8.2: 투명 배경 위젯 글자색을 배경화면 밝기에 맞춤(밝은 배경화면은 어두운 글자, 어두운 배경화면은 밝은 글자), 글자 그림자와 막대 빈 구간 보강"
-}
+{"versionCode":22,"versionName":"1.9.0","downloadUrl":"https://github.com/EnsoulK/antigravity-quota/releases/download/v1.9.0/AIQuota_v1.9.0.apk","changelog":"v1.9.0: 앱 화면을 3탭(대시보드·모델 안내·위젯·설정)으로 새로 만들고, 소진 예측과 잔여량·리셋 알림을 추가. 위젯에 Antigravity의 Claude·GPT 몫과 소진 예상을 표시하고, 위젯을 탭하면 앱을 열 수 있음."}
