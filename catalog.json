@@ -1,0 +1,334 @@
+{
+ "version": 1,
+ "note": "모델 안내 원본. cloud_pusher.py가 내 실측(my_stats)과 서빙 목록(serving)을 붙여 catalog.json으로 올린다. 확인하지 못한 항목은 적지 않는다.",
+ "groups": [
+  {
+   "key": "claude_code",
+   "title": "Claude 구독",
+   "desc": "Claude Code와 claude.ai가 함께 쓰는 몫. 5시간 한도와 주간 한도가 있고, Fable은 주간 한도가 따로 하나 더 있다."
+  },
+  {
+   "key": "gemini",
+   "title": "Antigravity · Gemini",
+   "desc": "Antigravity 요금제의 기본 몫. Gemini 4 Neon·Carbon·Hydrogen과 오케스트레이터가 이 몫을 쓴다."
+  },
+  {
+   "key": "ag_claude",
+   "title": "Antigravity · Claude·GPT",
+   "desc": "Antigravity 요금제에 포함된 별도 몫. Antigravity 안에서 Claude Opus·Sonnet을 부르면 이 몫이 줄고, Claude 구독 몫은 줄지 않는다."
+  }
+ ],
+ "models": [
+  {
+   "id": "claude-fable",
+   "name": "Claude Fable",
+   "maker": "Anthropic",
+   "rank": "최상위",
+   "tagline": "가장 어려운 추론과 오래 걸리는 자율 작업용",
+   "good_for": [
+    "여러 파일에 걸친 설계 판단",
+    "원인을 찾기 어려운 문제",
+    "긴 자율 작업"
+   ],
+   "watch_out": "한 번 답하는 데 몇 분씩 걸릴 수 있고, 구독에서는 Fable 전용 주간 한도가 따로 줄어든다.",
+   "context": "100만 토큰",
+   "price": "입력 $10 · 출력 $50 (100만 토큰당, API 5.1 기준)",
+   "groups": [
+    "claude_code"
+   ],
+   "source": "공식"
+  },
+  {
+   "id": "claude-opus-5-5",
+   "name": "Claude Opus 5.5",
+   "maker": "Anthropic",
+   "rank": "상위",
+   "tagline": "대부분의 개발 작업에 쓰는 기본 모델",
+   "good_for": [
+    "코드 작성과 수정",
+    "검토와 설계",
+    "도구를 여러 번 쓰는 작업"
+   ],
+   "watch_out": "Antigravity 안에서 쓰면 Claude·GPT 몫을 빨리 쓴다(내 실측 참고).",
+   "context": "100만 토큰",
+   "price": "입력 $4 · 출력 $20 (100만 토큰당, API 기준)",
+   "groups": [
+    "claude_code",
+    "ag_claude"
+   ],
+   "efforts": [
+    "low",
+    "medium",
+    "high"
+   ],
+   "source": "공식"
+  },
+  {
+   "id": "claude-sonnet-5-5",
+   "name": "Claude Sonnet 5.5",
+   "maker": "Anthropic",
+   "rank": "균형",
+   "tagline": "속도와 능력의 균형, 일상 코딩과 탐색용",
+   "good_for": [
+    "파일 찾기와 조회",
+    "일상적인 코드 수정",
+    "양이 많은 반복 작업"
+   ],
+   "context": "100만 토큰",
+   "price": "입력 $2 · 출력 $10 (100만 토큰당, API 기준)",
+   "groups": [
+    "claude_code",
+    "ag_claude"
+   ],
+   "efforts": [
+    "low",
+    "medium",
+    "high"
+   ],
+   "source": "공식"
+  },
+  {
+   "id": "claude-haiku-5-5",
+   "name": "Claude Haiku 5.5",
+   "maker": "Anthropic",
+   "rank": "경량",
+   "tagline": "단순하고 빨라야 하는 일용",
+   "good_for": [
+    "분류와 요약",
+    "짧은 변환",
+    "속도가 중요한 보조 작업"
+   ],
+   "context": "100만 토큰",
+   "price": "입력 $0.10 · 출력 $0.50 (100만 토큰당, 10만 토큰 이하 요청, API 기준)",
+   "groups": [
+    "claude_code"
+   ],
+   "source": "공식"
+  },
+  {
+   "id": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "maker": "Google",
+   "rank": "상위",
+   "tagline": "Hydrogen보다 윗급. 품질이 결과를 좌우하는 어려운 판단용",
+   "good_for": [
+    "어려운 판단과 2차 의견",
+    "배포 전 최종 검증"
+   ],
+   "watch_out": "Hydrogen보다 느리다(내 실측 참고).",
+   "groups": [
+    "gemini"
+   ],
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "source": "사용자 정보 · 내 실측 (공식 성능 수치 미확인)"
+  },
+  {
+   "id": "gemini-4-hydrogen",
+   "name": "Gemini 4 Hydrogen",
+   "maker": "Google",
+   "rank": "균형",
+   "tagline": "빠르고 몫을 적게 쓰는 주력 모델",
+   "good_for": [
+    "교차 검토",
+    "번역·요약·조사",
+    "범위가 좁은 코드 수정"
+   ],
+   "groups": [
+    "gemini"
+   ],
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "source": "내 실측 (공식 성능 수치 미확인)"
+  },
+  {
+   "id": "gemini-4-carbon",
+   "name": "Gemini 4 Carbon",
+   "maker": "Google",
+   "rank": "미확인",
+   "tagline": "시험 점수는 같았지만 느리고 몫을 많이 쓴다",
+   "good_for": [
+    "따로 지정할 때만 사용"
+   ],
+   "watch_out": "내 환경에서는 호출당 시간과 주간 몫 소비가 Hydrogen의 몇 배였다(내 실측 참고).",
+   "groups": [
+    "gemini"
+   ],
+   "efforts": [
+    "low",
+    "medium",
+    "high"
+   ],
+   "source": "내 실측 (공식 성능 수치 미확인)"
+  },
+  {
+   "id": "gemini-pro-orchestrator",
+   "name": "오케스트레이터 (Neon · Carbon · Argon)",
+   "maker": "Google",
+   "rank": "미확인",
+   "tagline": "한 번의 호출 안에서 일을 여러 하위 작업으로 나눠 맡긴다",
+   "good_for": [
+    "따로 지정할 때만 사용"
+   ],
+   "watch_out": "일을 나누기는 하지만 내 환경에서는 시간·몫 이득이 없었다(내 실측 참고).",
+   "groups": [
+    "gemini"
+   ],
+   "source": "내 실측 (공식 성능 수치 미확인)"
+  }
+ ],
+ "my_stats": {
+  "claude-opus-5-5-high": {
+   "n": 11,
+   "avg_sec": 75,
+   "weekly_drop": 6.23,
+   "adopted": 0,
+   "edited": 1,
+   "rejected": 0
+  },
+  "claude-opus-5-5-medium": {
+   "n": 13,
+   "avg_sec": 124,
+   "weekly_drop": 18.14,
+   "adopted": 7,
+   "edited": 5,
+   "rejected": 0
+  },
+  "claude-sonnet-5-5-medium": {
+   "n": 10,
+   "avg_sec": 15,
+   "weekly_drop": 1.27,
+   "adopted": 0,
+   "edited": 10,
+   "rejected": 0
+  },
+  "gemini-3.8-flash-high": {
+   "n": 792,
+   "avg_sec": 249,
+   "weekly_drop": 0.16,
+   "adopted": 14,
+   "edited": 23,
+   "rejected": 14
+  },
+  "gemini-3.8-flash-low": {
+   "n": 292,
+   "avg_sec": 92,
+   "weekly_drop": 0.06,
+   "adopted": 0,
+   "edited": 2,
+   "rejected": 0
+  },
+  "gemini-4-argon-high": {
+   "n": 5,
+   "avg_sec": 499,
+   "weekly_drop": 5.02,
+   "adopted": 0,
+   "edited": 1,
+   "rejected": 0
+  },
+  "gemini-4-carbon-high": {
+   "n": 16,
+   "avg_sec": 473,
+   "weekly_drop": 0.95,
+   "adopted": 0,
+   "edited": 4,
+   "rejected": 0
+  },
+  "gemini-4-carbon-medium": {
+   "n": 40,
+   "avg_sec": 383,
+   "weekly_drop": 1.44,
+   "adopted": 4,
+   "edited": 18,
+   "rejected": 2
+  },
+  "gemini-4-hydrogen-high": {
+   "n": 15,
+   "avg_sec": 207,
+   "weekly_drop": 0.44,
+   "adopted": 1,
+   "edited": 4,
+   "rejected": 0
+  },
+  "gemini-4-hydrogen-medium": {
+   "n": 1201,
+   "avg_sec": 41,
+   "weekly_drop": 0.08,
+   "adopted": 78,
+   "edited": 44,
+   "rejected": 6
+  },
+  "gemini-4-hydrogen-xhigh": {
+   "n": 1,
+   "avg_sec": 208,
+   "weekly_drop": 0.34,
+   "adopted": 0,
+   "edited": 0,
+   "rejected": 0
+  },
+  "gemini-4-neon-high": {
+   "n": 68,
+   "avg_sec": 186,
+   "weekly_drop": 0.52,
+   "adopted": 1,
+   "edited": 21,
+   "rejected": 0
+  },
+  "gemini-4-neon-medium": {
+   "n": 45,
+   "avg_sec": 223,
+   "weekly_drop": 1.17,
+   "adopted": 20,
+   "edited": 20,
+   "rejected": 3
+  },
+  "gemini-4-neon-xhigh": {
+   "n": 1,
+   "avg_sec": 469,
+   "weekly_drop": 1.06,
+   "adopted": 0,
+   "edited": 0,
+   "rejected": 0
+  },
+  "gemini-pro-orchestrator-neon": {
+   "n": 3,
+   "avg_sec": 239,
+   "weekly_drop": 1.44,
+   "adopted": 3,
+   "edited": 0,
+   "rejected": 0
+  }
+ },
+ "stats_days": 30,
+ "serving": [
+  "claude-opus-5-5-high",
+  "claude-opus-5-5-low",
+  "claude-opus-5-5-medium",
+  "claude-sonnet-5-5-high",
+  "claude-sonnet-5-5-low",
+  "claude-sonnet-5-5-medium",
+  "gemini-4-carbon-high",
+  "gemini-4-carbon-low",
+  "gemini-4-carbon-medium",
+  "gemini-4-hydrogen-high",
+  "gemini-4-hydrogen-low",
+  "gemini-4-hydrogen-medium",
+  "gemini-4-hydrogen-xhigh",
+  "gemini-4-neon-high",
+  "gemini-4-neon-low",
+  "gemini-4-neon-medium",
+  "gemini-4-neon-xhigh",
+  "gemini-pro-orchestrator",
+  "gemini-pro-orchestrator-argon",
+  "gemini-pro-orchestrator-neon"
+ ],
+ "updated_epoch": 1796971381
+}
