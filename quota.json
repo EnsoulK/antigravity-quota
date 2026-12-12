@@ -1,6 +1,6 @@
 {
-  "pushed_at_epoch": 1797059889,
-  "pushed_at_iso": "2026-12-12T07:18:09.038058+00:00",
+  "pushed_at_epoch": 1797059953,
+  "pushed_at_iso": "2026-12-12T07:19:13.248405+00:00",
   "gemini_daily_pct": 100,
   "gemini_daily_reset_epoch": 1797077889,
   "gemini_daily_reset_iso": "2026-12-12T12:18:09Z",
@@ -36,20 +36,20 @@
       "scoped": [
         {
           "name": "Fable",
-          "weekly_pct": 16.0,
+          "weekly_pct": 14.9,
           "weekly_reset_epoch": 1797062400
         }
       ],
       "key": "claude_code",
-      "updated_epoch": 1797059639,
+      "updated_epoch": 1797059953,
       "display_name": "Claude Code",
       "description": "Claude (5H + 주간)",
-      "daily_pct": 32.0,
+      "daily_pct": 27.0,
       "daily_reset_epoch": 1797062400,
-      "daily_reset_iso": "2026-12-12T08:00:00.200372+00:00",
-      "weekly_pct": 20.0,
+      "daily_reset_iso": "2026-12-12T08:00:00.320653+00:00",
+      "weekly_pct": 19.0,
       "weekly_reset_epoch": 1797062400,
-      "weekly_reset_iso": "2026-12-12T08:00:00.200397+00:00"
+      "weekly_reset_iso": "2026-12-12T08:00:00.320672+00:00"
     }
   }
 }
