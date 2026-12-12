@@ -1,6 +1,6 @@
 {
-  "pushed_at_epoch": 1797119450,
-  "pushed_at_iso": "2026-12-12T23:50:50.213187+00:00",
+  "pushed_at_epoch": 1797119517,
+  "pushed_at_iso": "2026-12-12T23:51:57.221108+00:00",
   "gemini_daily_pct": 95.1,
   "gemini_daily_reset_epoch": 1797133099,
   "gemini_daily_reset_iso": "2026-12-13T03:38:19Z",
@@ -41,15 +41,15 @@
         }
       ],
       "key": "claude_code",
-      "updated_epoch": 1797119195,
+      "updated_epoch": 1797119517,
       "display_name": "Claude Code",
       "description": "Claude (5H + 주간)",
-      "daily_pct": 64.0,
+      "daily_pct": 62.0,
       "daily_reset_epoch": 1797123000,
-      "daily_reset_iso": "2026-12-13T00:50:00.426028+00:00",
+      "daily_reset_iso": "2026-12-13T00:50:00.232196+00:00",
       "weekly_pct": 84.0,
       "weekly_reset_epoch": 1797667200,
-      "weekly_reset_iso": "2026-12-19T08:00:00.426051+00:00"
+      "weekly_reset_iso": "2026-12-19T08:00:00.232215+00:00"
     }
   }
 }
