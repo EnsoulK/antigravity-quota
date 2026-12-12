@@ -1,27 +1,27 @@
 {
-  "pushed_at_epoch": 1797038366,
-  "pushed_at_iso": "2026-12-12T01:19:26.619572+00:00",
+  "pushed_at_epoch": 1797038677,
+  "pushed_at_iso": "2026-12-12T01:24:37.137585+00:00",
   "gemini_daily_pct": 93.0,
   "gemini_daily_reset_epoch": 1797055832,
   "gemini_daily_reset_iso": "2026-12-12T06:10:32Z",
-  "weekly_pct": 52.3,
+  "weekly_pct": 52.5,
   "weekly_reset_epoch": 1797113025,
   "weekly_reset_iso": "2026-12-12T22:03:45Z",
   "models": {
     "gemini": {
-      "updated_epoch": 1797038366,
+      "updated_epoch": 1797038676,
       "key": "gemini",
       "display_name": "Gemini Models",
       "description": "Models within this group: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)",
       "daily_pct": 93.0,
       "daily_reset_epoch": 1797055832,
       "daily_reset_iso": "2026-12-12T06:10:32Z",
-      "weekly_pct": 52.3,
+      "weekly_pct": 52.5,
       "weekly_reset_epoch": 1797113025,
       "weekly_reset_iso": "2026-12-12T22:03:45Z"
     },
     "ag_claude": {
-      "updated_epoch": 1797038366,
+      "updated_epoch": 1797038676,
       "key": "ag_claude",
       "display_name": "Claude and GPT models",
       "description": "Models within this group: Claude Opus 5.5, Claude Sonnet 5.5",
@@ -37,19 +37,19 @@
         {
           "name": "Fable",
           "weekly_pct": 34.7,
-          "weekly_reset_epoch": 1797062399
+          "weekly_reset_epoch": 1797062400
         }
       ],
       "key": "claude_code",
-      "updated_epoch": 1797038366,
+      "updated_epoch": 1797038677,
       "display_name": "Claude Code",
       "description": "Claude (5H + 주간)",
       "daily_pct": 88.0,
-      "daily_reset_epoch": 1797044399,
-      "daily_reset_iso": "2026-12-12T02:59:59.670659+00:00",
+      "daily_reset_epoch": 1797044400,
+      "daily_reset_iso": "2026-12-12T03:00:00.212438+00:00",
       "weekly_pct": 34.0,
-      "weekly_reset_epoch": 1797062399,
-      "weekly_reset_iso": "2026-12-12T07:59:59.670680+00:00"
+      "weekly_reset_epoch": 1797062400,
+      "weekly_reset_iso": "2026-12-12T08:00:00.212462+00:00"
     }
   }
 }
