@@ -211,7 +211,7 @@
    "rejected": 0
   },
   "gemini-3.8-flash-high": {
-   "n": 705,
+   "n": 704,
    "avg_sec": 245,
    "weekly_drop": 0.13,
    "adopted": 4,
@@ -259,10 +259,10 @@
    "rejected": 0
   },
   "gemini-4-hydrogen-medium": {
-   "n": 1340,
-   "avg_sec": 41,
+   "n": 1394,
+   "avg_sec": 40,
    "weekly_drop": 0.09,
-   "adopted": 78,
+   "adopted": 74,
    "edited": 54,
    "rejected": 9
   },
@@ -322,5 +322,5 @@
   "gemini-pro-orchestrator-argon",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1797418464
+ "updated_epoch": 1797440110
 }
