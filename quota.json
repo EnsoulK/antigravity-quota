@@ -1,27 +1,27 @@
 {
-  "pushed_at_epoch": 1797400819,
-  "pushed_at_iso": "2026-12-16T06:00:19.938322+00:00",
+  "pushed_at_epoch": 1797401130,
+  "pushed_at_iso": "2026-12-16T06:05:30.070438+00:00",
   "gemini_daily_pct": 100,
-  "gemini_daily_reset_epoch": 1797418817,
-  "gemini_daily_reset_iso": "2026-12-16T11:00:17Z",
+  "gemini_daily_reset_epoch": 1797419129,
+  "gemini_daily_reset_iso": "2026-12-16T11:05:29Z",
   "weekly_pct": 50.6,
   "weekly_reset_epoch": 1797717825,
   "weekly_reset_iso": "2026-12-19T22:03:45Z",
   "models": {
     "gemini": {
-      "updated_epoch": 1797400818,
+      "updated_epoch": 1797401130,
       "key": "gemini",
       "display_name": "Gemini Models",
       "description": "Models within this group: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)",
       "daily_pct": 100,
-      "daily_reset_epoch": 1797418817,
-      "daily_reset_iso": "2026-12-16T11:00:17Z",
+      "daily_reset_epoch": 1797419129,
+      "daily_reset_iso": "2026-12-16T11:05:29Z",
       "weekly_pct": 50.6,
       "weekly_reset_epoch": 1797717825,
       "weekly_reset_iso": "2026-12-19T22:03:45Z"
     },
     "ag_claude": {
-      "updated_epoch": 1797400818,
+      "updated_epoch": 1797401130,
       "key": "ag_claude",
       "display_name": "Claude and GPT models",
       "description": "Models within this group: Claude Opus 5.5, Claude Sonnet 5.5",
@@ -41,15 +41,15 @@
         }
       ],
       "key": "claude_code",
-      "updated_epoch": 1797400631,
+      "updated_epoch": 1797400943,
       "display_name": "Claude Code",
       "description": "Claude (5H + 주간)",
       "daily_pct": 97.0,
       "daily_reset_epoch": 1797405000,
-      "daily_reset_iso": "2026-12-16T07:10:00.167642+00:00",
+      "daily_reset_iso": "2026-12-16T07:10:00.073497+00:00",
       "weekly_pct": 44.0,
       "weekly_reset_epoch": 1797667200,
-      "weekly_reset_iso": "2026-12-19T08:00:00.167662+00:00"
+      "weekly_reset_iso": "2026-12-19T08:00:00.073523+00:00"
     }
   }
 }
