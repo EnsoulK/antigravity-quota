@@ -1,27 +1,27 @@
 {
-  "pushed_at_epoch": 1797463436,
-  "pushed_at_iso": "2026-12-16T23:23:56.311047+00:00",
+  "pushed_at_epoch": 1797463746,
+  "pushed_at_iso": "2026-12-16T23:29:06.192696+00:00",
   "gemini_daily_pct": 100,
-  "gemini_daily_reset_epoch": 1797481435,
-  "gemini_daily_reset_iso": "2026-12-17T04:23:55Z",
+  "gemini_daily_reset_epoch": 1797481746,
+  "gemini_daily_reset_iso": "2026-12-17T04:29:06Z",
   "weekly_pct": 46.0,
   "weekly_reset_epoch": 1797717825,
   "weekly_reset_iso": "2026-12-19T22:03:45Z",
   "models": {
     "gemini": {
-      "updated_epoch": 1797463436,
+      "updated_epoch": 1797463746,
       "key": "gemini",
       "display_name": "Gemini Models",
       "description": "Models within this group: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)",
       "daily_pct": 100,
-      "daily_reset_epoch": 1797481435,
-      "daily_reset_iso": "2026-12-17T04:23:55Z",
+      "daily_reset_epoch": 1797481746,
+      "daily_reset_iso": "2026-12-17T04:29:06Z",
       "weekly_pct": 46.0,
       "weekly_reset_epoch": 1797717825,
       "weekly_reset_iso": "2026-12-19T22:03:45Z"
     },
     "ag_claude": {
-      "updated_epoch": 1797463436,
+      "updated_epoch": 1797463746,
       "key": "ag_claude",
       "display_name": "Claude and GPT models",
       "description": "Models within this group: Claude Opus 5.5, Claude Sonnet 5.5",
@@ -41,15 +41,15 @@
         }
       ],
       "key": "claude_code",
-      "updated_epoch": 1797463244,
+      "updated_epoch": 1797463560,
       "display_name": "Claude Code",
       "description": "Claude (5H + 주간)",
       "daily_pct": 97.0,
       "daily_reset_epoch": 1797473400,
-      "daily_reset_iso": "2026-12-17T02:10:00.028490+00:00",
+      "daily_reset_iso": "2026-12-17T02:10:00+00:00",
       "weekly_pct": 44.0,
       "weekly_reset_epoch": 1797667200,
-      "weekly_reset_iso": "2026-12-19T08:00:00.028514+00:00"
+      "weekly_reset_iso": "2026-12-19T08:00:00+00:00"
     }
   }
 }
