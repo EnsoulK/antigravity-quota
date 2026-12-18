@@ -211,9 +211,9 @@
    "rejected": 0
   },
   "gemini-3.8-flash-high": {
-   "n": 660,
-   "avg_sec": 248,
-   "weekly_drop": 0.13,
+   "n": 644,
+   "avg_sec": 247,
+   "weekly_drop": 0.14,
    "adopted": 1,
    "edited": 12,
    "rejected": 0
@@ -318,8 +318,12 @@
   "gemini-4-neon-low",
   "gemini-4-neon-medium",
   "gemini-4-neon-xhigh",
+  "gemini-helium-high",
+  "gemini-helium-low",
+  "gemini-helium-medium",
+  "gemini-helium-xhigh",
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1797613179
+ "updated_epoch": 1797634794
 }
