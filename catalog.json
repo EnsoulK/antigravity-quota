@@ -10,7 +10,7 @@
   {
    "key": "gemini",
    "title": "Antigravity · Gemini",
-   "desc": "Antigravity 요금제의 기본 몫. Gemini 4 Neon·Carbon·Hydrogen과 오케스트레이터가 이 몫을 쓴다."
+   "desc": "Antigravity 요금제의 기본 몫. Gemini Neon·Carbon·Helium·Hydrogen과 오케스트레이터가 이 몫을 쓴다."
   },
   {
    "key": "ag_claude",
@@ -170,8 +170,28 @@
    "source": "내 실측 (공식 성능 수치 미확인)"
   },
   {
+   "id": "gemini-helium",
+   "name": "Gemini Helium",
+   "maker": "Google",
+   "rank": "미확인",
+   "tagline": "2026-12-19 서빙 목록에 새로 나타난 모델. 아직 시험하지 않았다",
+   "good_for": [
+    "시험 전 — 따로 지정할 때만 사용"
+   ],
+   "groups": [
+    "gemini"
+   ],
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "source": "서빙 목록 · 사용량 조회의 묶음 설명 (성능 미확인)"
+  },
+  {
    "id": "gemini-pro-orchestrator",
-   "name": "오케스트레이터 (Neon · Carbon · Argon)",
+   "name": "오케스트레이터 (Neon · Carbon)",
    "maker": "Google",
    "rank": "미확인",
    "tagline": "한 번의 호출 안에서 일을 여러 하위 작업으로 나눠 맡긴다",
@@ -259,33 +279,57 @@
    "rejected": 0
   },
   "gemini-4-hydrogen-medium": {
-   "n": 1467,
+   "n": 1469,
    "avg_sec": 40,
    "weekly_drop": 0.09,
-   "adopted": 66,
-   "edited": 51,
+   "adopted": 67,
+   "edited": 52,
    "rejected": 7
   },
   "gemini-4-neon-high": {
-   "n": 99,
+   "n": 101,
    "avg_sec": 178,
-   "weekly_drop": 0.53,
+   "weekly_drop": 0.52,
    "adopted": 18,
-   "edited": 31,
+   "edited": 33,
    "rejected": 2
   },
   "gemini-4-neon-medium": {
-   "n": 75,
-   "avg_sec": 193,
-   "weekly_drop": 1.0,
-   "adopted": 44,
+   "n": 78,
+   "avg_sec": 190,
+   "weekly_drop": 0.98,
+   "adopted": 45,
    "edited": 23,
-   "rejected": 6
+   "rejected": 7
   },
   "gemini-4-neon-xhigh": {
    "n": 1,
    "avg_sec": 469,
    "weekly_drop": 1.06,
+   "adopted": 0,
+   "edited": 0,
+   "rejected": 0
+  },
+  "gemini-helium-high": {
+   "n": 2,
+   "avg_sec": 83,
+   "weekly_drop": 0.06,
+   "adopted": 0,
+   "edited": 0,
+   "rejected": 0
+  },
+  "gemini-helium-medium": {
+   "n": 3,
+   "avg_sec": 37,
+   "weekly_drop": 0.02,
+   "adopted": 0,
+   "edited": 0,
+   "rejected": 0
+  },
+  "gemini-helium-xhigh": {
+   "n": 1,
+   "avg_sec": 120,
+   "weekly_drop": 0.22,
    "adopted": 0,
    "edited": 0,
    "rejected": 0
@@ -325,5 +369,5 @@
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1797656426
+ "updated_epoch": 1797662127
 }
