@@ -1,1 +1,1 @@
-{"versionCode":22,"versionName":"1.9.0","downloadUrl":"https://github.com/EnsoulK/antigravity-quota/releases/download/v1.9.0/AIQuota_v1.9.0.apk","changelog":"v1.9.0: 앱 화면을 3탭(대시보드·모델 안내·위젯·설정)으로 새로 만들고, 소진 예측과 잔여량·리셋 알림을 추가. 위젯에 Antigravity의 Claude·GPT 몫과 소진 예상을 표시하고, 위젯을 탭하면 앱을 열 수 있음."}
+{"versionCode":23,"versionName":"1.9.1","downloadUrl":"https://github.com/EnsoulK/antigravity-quota/releases/download/v1.9.1/AIQuota_v1.9.1.apk","changelog":"v1.9.1: 모델 안내가 Antigravity에 새로 생긴 모델과 제공이 끝난 모델을 스스로 표시. Gemini Helium 안내 추가."}
