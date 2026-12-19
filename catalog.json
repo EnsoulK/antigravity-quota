@@ -207,7 +207,7 @@
  ],
  "my_stats": {
   "claude-opus-5-5-high": {
-   "n": 11,
+   "n": 12,
    "avg_sec": 75,
    "weekly_drop": 6.23,
    "adopted": 0,
@@ -231,9 +231,9 @@
    "rejected": 0
   },
   "gemini-3.8-flash-high": {
-   "n": 640,
-   "avg_sec": 248,
-   "weekly_drop": 0.13,
+   "n": 639,
+   "avg_sec": 249,
+   "weekly_drop": 0.14,
    "adopted": 1,
    "edited": 12,
    "rejected": 0
@@ -287,7 +287,7 @@
    "rejected": 7
   },
   "gemini-4-neon-high": {
-   "n": 101,
+   "n": 100,
    "avg_sec": 178,
    "weekly_drop": 0.52,
    "adopted": 18,
@@ -295,20 +295,12 @@
    "rejected": 2
   },
   "gemini-4-neon-medium": {
-   "n": 78,
-   "avg_sec": 190,
-   "weekly_drop": 0.98,
-   "adopted": 45,
-   "edited": 23,
+   "n": 75,
+   "avg_sec": 193,
+   "weekly_drop": 1.01,
+   "adopted": 46,
+   "edited": 22,
    "rejected": 7
-  },
-  "gemini-4-neon-xhigh": {
-   "n": 1,
-   "avg_sec": 469,
-   "weekly_drop": 1.06,
-   "adopted": 0,
-   "edited": 0,
-   "rejected": 0
   },
   "gemini-helium-high": {
    "n": 2,
@@ -319,11 +311,11 @@
    "rejected": 0
   },
   "gemini-helium-medium": {
-   "n": 3,
-   "avg_sec": 37,
-   "weekly_drop": 0.02,
-   "adopted": 0,
-   "edited": 0,
+   "n": 5,
+   "avg_sec": 38,
+   "weekly_drop": 0.04,
+   "adopted": 1,
+   "edited": 1,
    "rejected": 0
   },
   "gemini-helium-xhigh": {
@@ -369,5 +361,5 @@
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1797662127
+ "updated_epoch": 1797683758
 }
