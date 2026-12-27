@@ -223,17 +223,17 @@
    "rejected": 2
   },
   "gemini-3.8-flash-high": {
-   "n": 93,
-   "avg_sec": 255,
-   "weekly_drop": 0.13,
+   "n": 80,
+   "avg_sec": 252,
+   "weekly_drop": 0.14,
    "adopted": 0,
    "edited": 0,
    "rejected": 0
   },
   "gemini-3.8-flash-low": {
-   "n": 23,
-   "avg_sec": 127,
-   "weekly_drop": 0.05,
+   "n": 15,
+   "avg_sec": 154,
+   "weekly_drop": 0.01,
    "adopted": 0,
    "edited": 0,
    "rejected": 0
@@ -247,43 +247,43 @@
    "rejected": 0
   },
   "gemini-4-carbon-high": {
-   "n": 6,
-   "avg_sec": 427,
-   "weekly_drop": 0.7,
+   "n": 1,
+   "avg_sec": 146,
+   "weekly_drop": -0.51,
    "adopted": 0,
    "edited": 1,
    "rejected": 0
   },
   "gemini-4-carbon-medium": {
-   "n": 22,
-   "avg_sec": 547,
-   "weekly_drop": 2.06,
-   "adopted": 4,
-   "edited": 16,
+   "n": 20,
+   "avg_sec": 527,
+   "weekly_drop": 2.1,
+   "adopted": 3,
+   "edited": 15,
    "rejected": 2
   },
   "gemini-4-hydrogen-medium": {
-   "n": 610,
-   "avg_sec": 48,
+   "n": 592,
+   "avg_sec": 49,
    "weekly_drop": 0.08,
    "adopted": 38,
    "edited": 36,
    "rejected": 4
   },
   "gemini-4-neon-high": {
-   "n": 127,
-   "avg_sec": 289,
-   "weekly_drop": 0.92,
+   "n": 102,
+   "avg_sec": 328,
+   "weekly_drop": 1.07,
    "adopted": 23,
-   "edited": 58,
+   "edited": 59,
    "rejected": 2
   },
   "gemini-4-neon-medium": {
-   "n": 188,
+   "n": 189,
    "avg_sec": 196,
    "weekly_drop": 0.88,
    "adopted": 95,
-   "edited": 65,
+   "edited": 66,
    "rejected": 20
   },
   "gemini-helium-high": {
@@ -295,11 +295,11 @@
    "rejected": 0
   },
   "gemini-helium-medium": {
-   "n": 247,
+   "n": 254,
    "avg_sec": 78,
    "weekly_drop": 0.29,
    "adopted": 36,
-   "edited": 117,
+   "edited": 118,
    "rejected": 58
   },
   "gemini-helium-xhigh": {
@@ -345,5 +345,5 @@
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1798377140
+ "updated_epoch": 1798398757
 }
