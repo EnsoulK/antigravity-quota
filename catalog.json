@@ -223,9 +223,9 @@
    "rejected": 2
   },
   "gemini-3.8-flash-high": {
-   "n": 80,
-   "avg_sec": 252,
-   "weekly_drop": 0.14,
+   "n": 26,
+   "avg_sec": 285,
+   "weekly_drop": 0.15,
    "adopted": 0,
    "edited": 0,
    "rejected": 0
@@ -263,9 +263,9 @@
    "rejected": 2
   },
   "gemini-4-hydrogen-medium": {
-   "n": 592,
-   "avg_sec": 49,
-   "weekly_drop": 0.08,
+   "n": 536,
+   "avg_sec": 51,
+   "weekly_drop": 0.09,
    "adopted": 38,
    "edited": 36,
    "rejected": 4
@@ -279,12 +279,12 @@
    "rejected": 2
   },
   "gemini-4-neon-medium": {
-   "n": 189,
-   "avg_sec": 196,
-   "weekly_drop": 0.88,
-   "adopted": 95,
-   "edited": 66,
-   "rejected": 20
+   "n": 196,
+   "avg_sec": 192,
+   "weekly_drop": 0.86,
+   "adopted": 96,
+   "edited": 69,
+   "rejected": 23
   },
   "gemini-helium-high": {
    "n": 2,
@@ -295,8 +295,8 @@
    "rejected": 0
   },
   "gemini-helium-medium": {
-   "n": 254,
-   "avg_sec": 78,
+   "n": 255,
+   "avg_sec": 77,
    "weekly_drop": 0.29,
    "adopted": 36,
    "edited": 118,
@@ -345,5 +345,5 @@
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1798398757
+ "updated_epoch": 1798420390
 }
