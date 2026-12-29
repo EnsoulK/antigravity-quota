@@ -239,26 +239,26 @@
    "rejected": 4
   },
   "gemini-4-neon-high": {
-   "n": 110,
-   "avg_sec": 319,
-   "weekly_drop": 1.06,
-   "adopted": 27,
+   "n": 111,
+   "avg_sec": 322,
+   "weekly_drop": 1.07,
+   "adopted": 28,
    "edited": 64,
    "rejected": 3
   },
   "gemini-4-neon-medium": {
-   "n": 202,
+   "n": 201,
    "avg_sec": 189,
    "weekly_drop": 0.86,
    "adopted": 100,
-   "edited": 71,
+   "edited": 70,
    "rejected": 23
   },
   "gemini-helium-high": {
-   "n": 2,
-   "avg_sec": 83,
-   "weekly_drop": 0.06,
-   "adopted": 0,
+   "n": 3,
+   "avg_sec": 125,
+   "weekly_drop": 0.38,
+   "adopted": 1,
    "edited": 0,
    "rejected": 0
   },
@@ -313,5 +313,5 @@
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1798528579
+ "updated_epoch": 1798550223
 }
