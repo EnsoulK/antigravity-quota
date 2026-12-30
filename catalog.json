@@ -263,9 +263,9 @@
    "rejected": 0
   },
   "gemini-helium-medium": {
-   "n": 280,
-   "avg_sec": 76,
-   "weekly_drop": 0.29,
+   "n": 282,
+   "avg_sec": 75,
+   "weekly_drop": 0.3,
    "adopted": 38,
    "edited": 129,
    "rejected": 60
@@ -313,5 +313,5 @@
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1798593529
+ "updated_epoch": 1798615136
 }
