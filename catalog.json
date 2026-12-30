@@ -247,10 +247,10 @@
    "rejected": 3
   },
   "gemini-4-neon-medium": {
-   "n": 203,
+   "n": 204,
    "avg_sec": 188,
    "weekly_drop": 0.85,
-   "adopted": 102,
+   "adopted": 103,
    "edited": 70,
    "rejected": 23
   },
@@ -263,11 +263,11 @@
    "rejected": 0
   },
   "gemini-helium-medium": {
-   "n": 278,
+   "n": 280,
    "avg_sec": 76,
    "weekly_drop": 0.29,
    "adopted": 38,
-   "edited": 128,
+   "edited": 129,
    "rejected": 60
   },
   "gemini-helium-xhigh": {
@@ -313,5 +313,5 @@
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1798571875
+ "updated_epoch": 1798593529
 }
