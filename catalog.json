@@ -223,7 +223,7 @@
    "rejected": 2
   },
   "gemini-4-hydrogen-medium": {
-   "n": 477,
+   "n": 478,
    "avg_sec": 51,
    "weekly_drop": 0.08,
    "adopted": 38,
@@ -255,8 +255,8 @@
    "rejected": 0
   },
   "gemini-helium-medium": {
-   "n": 287,
-   "avg_sec": 75,
+   "n": 288,
+   "avg_sec": 74,
    "weekly_drop": 0.3,
    "adopted": 38,
    "edited": 130,
@@ -305,5 +305,5 @@
   "gemini-pro-orchestrator",
   "gemini-pro-orchestrator-neon"
  ],
- "updated_epoch": 1798809790
+ "updated_epoch": 1798831433
 }
